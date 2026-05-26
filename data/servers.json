@@ -1,0 +1,6 @@
+[
+  {"hostname": "SRV-DC01", "role": "Domain Controller", "os": "Windows Server 2022", "site": "Ohio-HQ", "criticality": "high"},
+  {"hostname": "SRV-FILE01", "role": "File Server", "os": "Windows Server 2019", "site": "Ohio-HQ", "criticality": "medium"},
+  {"hostname": "SRV-APP01", "role": "Application Server", "os": "Windows Server 2022", "site": "Ohio-HQ", "criticality": "high"},
+  {"hostname": "SRV-MON01", "role": "Monitoring", "os": "Ubuntu 22.04", "site": "Remote", "criticality": "medium"}
+]

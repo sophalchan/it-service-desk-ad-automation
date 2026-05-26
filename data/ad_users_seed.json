@@ -1,0 +1,5 @@
+[
+  {"sam": "jsmith", "display_name": "Jane Smith", "email": "jsmith@corp.local", "ou": "OU=Users,DC=corp,DC=local", "groups": ["Helpdesk", "VPN-Users"], "enabled": true},
+  {"sam": "pchan", "display_name": "Sophal Chan", "email": "sophalchan@corp.local", "ou": "OU=Engineering,DC=corp,DC=local", "groups": ["Engineering", "VPN-Users", "AD-Operators"], "enabled": true},
+  {"sam": "svc_backup", "display_name": "Backup Service", "email": "svc_backup@corp.local", "ou": "OU=ServiceAccounts,DC=corp,DC=local", "groups": ["Backup-Operators"], "enabled": true}
+]
